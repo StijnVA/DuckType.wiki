@@ -4,18 +4,18 @@ Sometimes, you may want to apply behaviors dynamically without decorating proper
 Step 1: Define Your Class
 Let’s start with a simple class that contains the property you want to validate. In this example, we have a class called MyClass with an EmailAddress property:
 
-csharp
-Code kopiëren
+```csharp
+
 public class MyClass
 {
     public virtual string EmailAddress { get; set; }
 }
+```
 Step 2: Apply the Behavior Dynamically
 Instead of using attributes, you can configure the behavior for a property using the GetSmartController() method. This allows you to explicitly add behaviors to properties at runtime.
 
 Example Test Code:
-csharp
-Code kopiëren
+```csharp
 [Fact]
 public void TheSmartEmailPropertyShouldThrowAnExceptionWhenSetWithAnInvalidValue_Fluent()
 {
@@ -34,3 +34,4 @@ public void TheSmartEmailPropertyShouldThrowAnExceptionWhenSetWithAnInvalidValue
     smart.Invoking(s => s.EmailAddress = "notAnEmailAddress")
         .Should().Throw<SmartException>(); // Expect an exception for invalid email
 }
+```
