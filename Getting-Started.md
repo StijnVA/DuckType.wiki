@@ -7,10 +7,11 @@ DuckType enables objects to dynamically conform to interfaces at runtime. It’s
 ## Getting started
 Add the library to your project.
 
+```
 dotnet add package DuckType
+```
 
-
-````
+```
 using System;
 using DuckType.Core.Smart;
 
