@@ -2,7 +2,7 @@
 
 This guide will walk you through the process of creating and applying a smart behavior to enforce email validation using `SmartProperty` in your .NET project. By the end of this tutorial, you’ll have a reusable attribute that validates email addresses and prevents invalid values from being assigned.
 
-The AllowOnlyEmailAddress exists in the package DuckType. This tutorial shows how you could have build it using the DuckType.Core package, as an example to build your own.
+The `AllowOnlyEmailAddress `exists in the package `DuckType`. This tutorial shows how you could have build it using the `DuckType.Core` package, as an example to build your own.
 
 ---
 
