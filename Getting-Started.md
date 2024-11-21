@@ -13,7 +13,7 @@ dotnet add package DuckType
 
 ```
 using System;
-using DuckType.Core.Smart;
+using DuckType;
 
 namespace DuckType.HelloWorld
 {
@@ -23,7 +23,7 @@ namespace DuckType.HelloWorld
         {
             // Create an anonymous object
             var duck = new { Msg = "Hello World" }
-                .DuckType<IDuck>(); // Cast it dynamically to IDuck
+                .AsDuck<IDuck>(); // Cast it dynamically to IDuck
 
             // Print the message using the dynamically adapted interface
             Print(duck);
