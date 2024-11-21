@@ -68,8 +68,7 @@ To enforce email validation, apply the `SmartEmailAttribute` to the desired prop
 ### Code:
 ```csharp
 public interface IMyClass
-{
-    [SmartEmail]
+{   
     string EmailAddress { get; set; }
 }
 
