@@ -25,7 +25,7 @@ namespace DuckType.HelloWorld
             var duck = new { Msg = "Hello World" }
                 .AsDuck<IDuck>(); // Cast it dynamically to IDuck
 
-            // Print the message using the dynamically adapted interface
+            // Pass the duck to a method accepting the IDuck           
             Print(duck);
         }
 
