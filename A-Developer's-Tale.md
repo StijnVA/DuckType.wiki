@@ -18,6 +18,7 @@ On top of this, they had crafted custom UI components that dynamically adjusted 
 ```
 
 But this innovation came at a steep cost. The `Entity<T>` wrapper was incompatible with most off-the-shelf frameworks and components, especially those relying on iterators or reflection. What initially seemed like a solution became a bottleneck.
+
 ---
 
 ### **The Challenge**  
