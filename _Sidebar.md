@@ -1,9 +1,9 @@
 # Wiki Navigation
 
 - [Home](Home)
+- [A Developer's Tale](A-Developer's-Tale)
 - [Getting Started](Getting-Started)
-- [Tutorials](Tutorials)
-  - [Basic Usage](Basic-Usage)
-  - [Advanced Features](Advanced-Features)
-- [FAQ](FAQ)
-- [API Reference](API-Reference)
+- [Tutorials]
+  - [Email Validation](Email-Validation)
+  - [Email Validation: Applying a Behavior Without Using Attributes](Email-Validation:-Applying-a-Behavior-Without-Using-Attributes)
+  - [Using FooValidator with SmartFluentValidation](Tutorial:-Using-FooValidator-with-SmartFluentValidation)
