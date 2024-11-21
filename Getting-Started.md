@@ -4,6 +4,12 @@ Welcome to the world of DuckType, a lightweight and dynamic approach to achievin
 ## What is DuckType?
 DuckType enables objects to dynamically conform to interfaces at runtime. It’s inspired by the "duck typing" concept: "If it looks like a duck, swims like a duck, and quacks like a duck, it must be a duck."
 
+## Getting started
+Add the library to your project.
+
+dotnet add package DuckType
+
+
 ````
 using System;
 using DuckType.Core.Smart;
