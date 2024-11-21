@@ -9,8 +9,15 @@ The approach involved wrapping each business entity in a structure they called `
 
 On top of this, they had crafted custom UI components that dynamically adjusted their behavior based on these permissions. Labels disappeared, fields transformed into read-only text, and the interface bent itself to the user's access rights.  
 
-But this innovation came at a steep cost. The `Entity<T>` wrapper was incompatible with most off-the-shelf frameworks and components, especially those relying on iterators or reflection. What initially seemed like a solution became a bottleneck.  
+```csharp
+   //Something allong the line  
+   var customerEntity = new Entity<Customer>(customer);
 
+  //Where the customer could be accessed through
+  customerEntity.Value
+```
+
+But this innovation came at a steep cost. The `Entity<T>` wrapper was incompatible with most off-the-shelf frameworks and components, especially those relying on iterators or reflection. What initially seemed like a solution became a bottleneck.
 ---
 
 ### **The Challenge**  
