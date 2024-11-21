@@ -6,4 +6,4 @@
 - [Tutorials]
   - [Email Validation](Email-Validation)
   - [Email Validation: Applying a Behavior Without Using Attributes](Email-Validation-Applying-a-Behavior-Without-Using-Attributes)
-  - [Using FooValidator with SmartFluentValidation](Tutorial-Using-FooValidator-with-SmartFluentValidation)
+  - [Using FooValidator with SmartFluentValidation](Using FooValidator with SmartFluentValidation)
