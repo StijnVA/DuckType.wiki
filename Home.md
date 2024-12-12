@@ -112,11 +112,7 @@ catch (ArgumentOutOfRangeException ex)
 
 ### Custom Behaviors
 
-Developers can implement custom behaviors by extending the existing `CompensationBehavior` enum or by adding new attributes to define bespoke property logic.
-
-### Supported Data Types
-
-In addition to `int`, the library supports other types such as `long`, `float`, and `double`, with attributes like `BetweenBoundariesLong` and similar constructs.
+Developers can implement custom behaviors by adding new attributes to define bespoke property logic.
 
 ## Contributing
 
