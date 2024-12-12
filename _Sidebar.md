@@ -6,4 +6,5 @@
 - [Tutorials]
   - [Email Validation](Email-Validation)
   - [Email Validation: Applying a Behavior Without Using Attributes](Email-Validation-Applying-a-Behavior-Without-Using-Attributes)
+  - [Between Boundries](Between-Boundaries-Attribute)
   - [Using FooValidator with SmartFluentValidation](Using-FooValidator-with-SmartFluentValidation)
